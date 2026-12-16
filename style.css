@@ -44,3 +44,16 @@
 .project-card + .project-card {
   margin-top: 16px;
 }
+
+/* OmegaComments: harmoniza o widget com o site e preserva a largura do Turnstile. */
+#comentarios{scroll-margin-top:145px}
+#comentarios.oc-widget h2{letter-spacing:-.4px}
+@media(max-width:365px){
+  #comentarios.oc-widget{
+    width:max(312px,calc(100% - 30px));
+    max-width:calc(100% - 8px);
+    padding-inline:clamp(5px,calc((100vw - 342px)/2 + 5px),16px);
+  }
+}
+
+@media(max-width:680px){#comentarios{scroll-margin-top:190px}}
